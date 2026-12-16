@@ -203,6 +203,8 @@ A 6-phase, non-linear workflow — **recon → map & rank → hunt → validate 
 ---
 ## Authorization
 
+Stop if authorization is unclear or private data appears unexpectedly. For a third-party incident, contact the affected owner through their designated private channel. For a problem in this repository, follow the [security policy](SECURITY.md). Keep credentials and raw evidence out of public issues.
+
 These skills are intended for assets you **own** or have **written authorization to assess** (bug-bounty in-scope assets, pentest engagement letters, CTF challenges, your own infrastructure).
 
 The skills include validation gates that auto-trigger when you point Claude at unverified third-party targets — `triage-validation`'s 7-Question Gate explicitly asks whether the asset is in scope (Q3) and on the program's accepted-impact list (Q2). The `bugcrowd-reporting` skill includes researcher-side hygiene (Bugcrowdninja alias, account-state restoration, friendly-tester posture) that signals legitimate authorized testing to the target's fraud team.
